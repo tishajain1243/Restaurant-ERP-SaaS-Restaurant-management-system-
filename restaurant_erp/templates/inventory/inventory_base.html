@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Inventory{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'inventory.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Inventory Module</h2>
+        <ul>
+            <li><a href="{% url 'inventory_dashboard' %}">Dashboard</a></li>
+            <li><a href="{% url 'item_list' %}">Items</a></li>
+            <li><a href="{% url 'item_create' %}">Add Item</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

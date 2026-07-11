@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="{% static 'employees.css' %}">
+</head>
+<body>
+    <div class="employees-container">
+        <h2>Employees</h2>
+        <a href="{% url 'employee_create' %}">Add New Employee</a>
+        <ul class="employee-list">
+            {% for employee in employees %}
+                <li>
+                    {{ employee.name }} - {{ employee.role }} - {{ employee.email }}
+                    <a href="{% url 'employee_update' employee.pk %}">Edit</a>
+                    <a href="{% url 'employee_delete' employee.pk %}">Delete</a>
+                </li>
+            {% empty %}
+                <li>No employees yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

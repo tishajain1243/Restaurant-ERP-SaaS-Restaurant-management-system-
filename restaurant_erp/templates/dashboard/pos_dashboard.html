@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>POS Dashboard</title>
+    <link rel="stylesheet" href="{% static 'pos_dashboard.css' %}">
+</head>
+<body>
+<div class="pos-dashboard">
+    <h2>💻 POS Dashboard</h2>
+    <p>Welcome {{ user.username }} ({{ user.role }})</p>
+
+    <div class="pos-actions">
+        <div class="action-card new-order">
+            <h3>➕ New Order</h3>
+            <a href="{% url 'order_create' %}" class="btn">Create</a>
+        </div>
+        <div class="action-card view-orders">
+            <h3>📋 View Orders</h3>
+            <a href="{% url 'order_list' %}" class="btn">Open</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

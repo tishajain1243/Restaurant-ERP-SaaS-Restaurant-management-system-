@@ -1,0 +1,38 @@
+{% extends 'inventory/inventory_base.html' %}
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h2 class="page-title">{{ title }}</h2>
+    <form method="post" class="item-form">
+        {% csrf_token %}
+
+        <!-- ✅ Category Dropdown -->
+        <div class="form-group">
+            <label for="id_category">Category:</label>
+            {{ form.category }}
+        </div>
+
+        <!-- ✅ Name -->
+        <div class="form-group">
+            <label for="id_name">Name:</label>
+            {{ form.name }}
+        </div>
+
+        <!-- ✅ Price -->
+        <div class="form-group">
+            <label for="id_price">Price:</label>
+            {{ form.price }}
+        </div>
+
+        <!-- ✅ Stock -->
+        <div class="form-group">
+            <label for="id_stock">Stock:</label>
+            {{ form.stock }}
+        </div>
+
+        <button type="submit" class="btn save">Save</button>
+        <a href="{% url 'item_list' %}" class="btn cancel">Cancel</a>
+    </form>
+</div>
+{% endblock %}

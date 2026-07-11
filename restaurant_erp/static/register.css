@@ -1,0 +1,38 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.register-container {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(255,255,255,0.25);
+}
+
+.register-container h2 {
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.register-container button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background: linear-gradient(135deg, #1e8449, #229954);
+}

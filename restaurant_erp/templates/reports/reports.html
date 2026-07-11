@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reports</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="{% static 'reports.css' %}">
+</head>
+<body>
+    <div class="reports-container">
+        <h2>Reports Dashboard</h2>
+
+        <canvas id="dailyChart"></canvas>
+        <canvas id="weeklyChart"></canvas>
+        <canvas id="monthlyChart"></canvas>
+    </div>
+
+    <script src="{% static 'js/reports.js' %}"></script>
+</body>
+</html>

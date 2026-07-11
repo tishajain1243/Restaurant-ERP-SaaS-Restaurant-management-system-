@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{% static 'admin_dashboard.css' %}">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <div class="welcome-card">
+        <h2>👋 Welcome, {{ user.username }}</h2>
+        <p><strong>Role:</strong> {{ user.role }}</p>
+    </div>
+
+    <div class="modules">
+
+        <div class="module">
+            <h3>👥 Employees</h3>
+            <a href="{% url 'employees_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>📊 Reports</h3>
+            <a href="{% url 'reports_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>🍽️ Menu</h3>
+            <a href="{% url 'menu_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>🛒 POS</h3>
+            <a href="{% url 'pos_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>💳 Billing</h3>
+            <a href="{% url 'billing_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>📦 Inventory</h3>
+            <a href="{% url 'inventory_dashboard' %}">Open</a>
+        </div>
+
+        <div class="module">
+            <h3>🧾 KOT</h3>
+            <a href="{% url 'kot_dashboard' %}">Open</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

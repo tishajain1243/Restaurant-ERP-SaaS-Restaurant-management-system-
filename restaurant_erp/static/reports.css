@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    min-height: 100vh;
+    padding: 40px;
+    color: #e5e7eb;
+}
+
+/* Container */
+.reports-container {
+    width: 80%;
+    margin: 0 auto;
+    background: rgba(30, 41, 59, 0.9);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.reports-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #38bdf8; /* neon cyan accent */
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0 0 12px rgba(56,189,248,0.6);
+}
+
+/* Report List */
+.report-list li {
+    background: #1e293b;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+    color: #f1f5f9;
+}
+
+.report-list li:hover {
+    background: #334155;
+    transform: scale(1.02);
+}
+
+/* Form Inputs */
+form input, form textarea, form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #f1f5f9;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 6px 18px rgba(56,189,248,0.4);
+}
+
+form button:hover {
+    background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+    transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

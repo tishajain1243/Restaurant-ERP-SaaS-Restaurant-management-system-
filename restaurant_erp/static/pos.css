@@ -1,0 +1,279 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    margin: 0;
+    padding: 30px;
+    color: white;
+}
+
+/* =========================
+   ORDERS PAGE
+========================= */
+.pos-orders {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.pos-orders h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+/* =========================
+   TABLE
+========================= */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.95);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.order-table th {
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.order-table td {
+    padding: 14px;
+    color: #1e293b;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.order-table tr:hover {
+    background: #f8fafc;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: #38bdf8;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #0ea5e9;
+}
+
+.btn.edit {
+    background: #10b981;
+    color: white;
+}
+
+.btn.edit:hover {
+    background: #059669;
+}
+
+.btn.delete {
+    background: #ef4444;
+    color: white;
+}
+
+.btn.delete:hover {
+    background: #dc2626;
+}
+
+/* =========================
+   STAFF DASHBOARD
+========================= */
+.staff-dashboard {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.staff-dashboard .actions {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.staff-dashboard .summary {
+    margin-top: 30px;
+    background: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 16px;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.staff-dashboard .summary h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.staff-dashboard .summary ul {
+    list-style: none;
+    padding: 0;
+}
+
+.staff-dashboard .summary li {
+    color: #1e293b;
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+/* =========================
+   CREATE ORDER FORM
+========================= */
+
+.create-order-container {
+    width: 550px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.create-order-container h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.create-order-container label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.create-order-container input,
+.create-order-container select,
+.create-order-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.create-order-container input:focus,
+.create-order-container select:focus,
+.create-order-container textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56,189,248,0.25);
+}
+
+.create-order-container button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.create-order-container button:hover {
+    background: #0ea5e9;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #38bdf8;
+}
+/* =========================
+   CREATE ORDER FORM
+========================= */
+
+.pos-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.pos-container h2 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #1e293b;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56,189,248,0.4);
+}
+
+.pos-container .btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    padding: 14px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.pos-container p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pos-container p a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pos-container p a:hover {
+    color: #0ea5e9;
+}

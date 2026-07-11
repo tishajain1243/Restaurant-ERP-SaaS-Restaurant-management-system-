@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reports</title>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'reports.css' %}">
+    <style>
+        /*  Canvas size control */
+        .charts-container canvas {
+            max-width: 650px;   /* width कम */
+            max-height: 450px;  /* height कम */
+            margin: 40px auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <h2>Reports Dashboard</h2>
+
+    <div class="charts-container">
+        <h3>Daily Sales</h3>
+        <canvas id="dailyChart" width="400" height="200"></canvas>
+
+        <h3>Weekly Revenue</h3>
+        <canvas id="weeklyChart" width="400" height="200"></canvas>
+
+        <h3>Monthly Orders</h3>
+        <canvas id="monthlyChart" width="400" height="200"></canvas>
+    </div>
+
+    <!--  Inject backend data safely -->
+    <script id="daily-data" type="application/json">
+        {{ daily_data|json_script:"daily-data" }}
+    </script>
+    <script id="weekly-data" type="application/json">
+        {{ weekly_data|json_script:"weekly-data" }}
+    </script>
+    <script id="monthly-data" type="application/json">
+        {{ monthly_data|json_script:"monthly-data" }}
+    </script>
+
+    <script>
+        //  Parse JSON safely (no red lines)
+        const dailyData = JSON.parse(document.getElementById('daily-data').textContent);
+        const weeklyData = JSON.parse(document.getElementById('weekly-data').textContent);
+        const monthlyData = JSON.parse(document.getElementById('monthly-data').textContent);
+    </script>
+
+    <!--  External JS file with Chart.js logic -->
+    <script src="{% static 'js/reports.js' %}"></script>
+</body>
+</html>

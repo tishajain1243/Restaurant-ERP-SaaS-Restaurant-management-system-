@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KOT Dashboard</title>
+    <link rel="stylesheet" href="{% static 'kot_dashboard.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- ✅ Navbar -->
+    <nav class="navbar">
+        <div class="kot-menu">
+            <h2><i class="fas fa-utensils"></i> KOT</h2>
+            <ul>
+                <li><a href="{% url 'kot_dashboard' %}">Dashboard</a></li>
+                <li><a href="{% url 'kot_create' %}">Create KOT</a></li>
+                <li><a href="{% url 'kot_list' %}">KOT List</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ✅ Stats Cards (Clickable) -->
+    <div class="dashboard">
+        <div class="card blue">
+            <h3><a href="{% url 'kot_list' %}">Total KOTs</a></h3>
+            <p>{{ total_kots }}</p>
+        </div>
+        <div class="card orange">
+            <h3><a href="{% url 'kot_pending_list' %}">Pending</a></h3>
+            <p>{{ pending_kots }}</p>
+        </div>
+        <div class="card purple">
+            <h3><a href="{% url 'kot_preparing_list' %}">Preparing</a></h3>
+            <p>{{ preparing_kots }}</p>
+        </div>
+        <div class="card green">
+            <h3><a href="{% url 'kot_ready_list' %}">Ready</a></h3>
+            <p>{{ ready_kots }}</p>
+        </div>
+    </div>
+
+    <!-- ✅ KOT Cards -->
+    <div class="kot-grid">
+        {% for kot in kots %}
+            <div class="kot-card">
+                <h4>Order #{{ kot.order.id }}</h4>
+                <p>Status: {{ kot.status }}</p>
+                <p>Created: {{ kot.created_at }}</p>
+                <p>Updated: {{ kot.updated_at }}</p>
+            </div>
+        {% empty %}
+            <p>No KOTs found.</p>
+        {% endfor %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu-nav {
+    color: #fff;
+    text-align: center;
+}
+
+.menu-nav h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.menu-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.menu-nav ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.menu-nav ul li a:hover {
+    background: #f59e0b;
+    color: white;
+}
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px auto;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 230px;
+    padding: 24px;
+    border-radius: 18px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.35);
+}
+
+.card h3 a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Card Colors */
+.card.blue {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.card.green {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.card.red {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* =========================
+   CATEGORY TITLE
+========================= */
+.category-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 40px 0 20px;
+    text-align: center;
+    color: #f8fafc;
+}
+
+/* =========================
+   CATEGORY GRID
+========================= */
+.category-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   MENU CARDS
+========================= */
+.menu-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 18px;
+    border-radius: 16px;
+    width: 240px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.35);
+}
+
+.menu-card h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #f59e0b;
+}
+
+.menu-card p {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin: 6px 0;
+}

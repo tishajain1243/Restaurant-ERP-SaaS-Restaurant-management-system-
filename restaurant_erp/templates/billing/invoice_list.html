@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoices</title>
+    <link rel="stylesheet" href="{% static 'billing.css' %}">
+</head>
+<body>
+    <div class="billing-container">
+        <h2>Invoices</h2>
+        <a href="{% url 'invoice_create' %}">Create New Invoice</a>
+        <ul class="invoice-list">
+            {% for invoice in invoices %}
+                <li>{{ invoice.invoice_number }} - {{ invoice.order.customer_name }} - ₹{{ invoice.total_amount }}</li>
+            {% empty %}
+                <li>No invoices yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

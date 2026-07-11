@@ -1,0 +1,90 @@
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: #fff;
+    padding: 16px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Dashboard Cards */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 60px auto;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    padding: 28px;
+    border-radius: 18px;
+    text-align: center;
+    width: 250px;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.28);
+}
+
+.card i {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+    color: white;
+}

@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reports Dashboard</title>
+    <link rel="stylesheet" href="{% static 'reports_dashboard.css' %}">
+</head>
+<body>
+<div class="dashboard-container">
+    <h2>Reports Dashboard</h2>
+    <p>Welcome {{ user.username }} ({{ user.role }})</p>
+
+    <div class="modules">
+        <div class="module"><h3>All Reports</h3><a href="{% url 'report_list' %}">Open</a></div>
+        <div class="module"><h3>Create Report</h3><a href="{% url 'report_create' %}">New</a></div>
+    </div>
+</div>
+</body>
+</html>

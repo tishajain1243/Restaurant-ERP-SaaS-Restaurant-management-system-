@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KOTs</title>
+    <link rel="stylesheet" href="{% static 'kot.css' %}">
+</head>
+<body>
+    <div class="kot-container">
+        <h2>Kitchen Order Tickets</h2>
+        <a href="{% url 'kot_create' %}">Create New KOT</a>
+        <ul class="kot-list">
+            {% for kot in kots %}
+                <li>
+                    Order: {{ kot.order.id }} | Table: {{ kot.table_number }} | Status: {{ kot.status }}
+                    <a href="{% url 'kot_update' kot.pk %}">Edit</a>
+                    <a href="{% url 'kot_delete' kot.pk %}">Delete</a>
+                </li>
+            {% empty %}
+                <li>No KOTs yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

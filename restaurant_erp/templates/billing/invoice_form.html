@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Invoice</title>
+    <link rel="stylesheet" href="{% static 'billing.css' %}">
+    <script src="{% static 'js/billing.js' %}"></script>
+</head>
+<body>
+    <div class="billing-container">
+        <h2>Create Invoice</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Save</button>
+        </form>
+    </div>
+</body>
+</html>

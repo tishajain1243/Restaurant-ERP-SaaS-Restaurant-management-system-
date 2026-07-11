@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+    <link rel="stylesheet" href="{% static 'menu.css' %}">
+</head>
+<body>
+    <div class="menu-container">
+        <h2>Menu Items</h2>
+        <a href="{% url 'menu_create' %}">Add New Item</a> |
+        <a href="{% url 'recipe_create' %}">Add Recipe</a>
+        <ul class="menu-list">
+            {% for item in items %}
+                <li>
+                    {{ item.name }} - ₹{{ item.price }} ({{ item.category.name }})
+                    {% if item.is_available %}
+                        <span class="available">Available</span>
+                    {% else %}
+                        <span class="not-available">Not Available</span>
+                    {% endif %}
+                </li>
+            {% empty %}
+                <li>No items yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

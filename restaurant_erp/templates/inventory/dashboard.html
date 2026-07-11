@@ -1,0 +1,22 @@
+{% extends 'inventory/inventory_base.html' %}
+{% block title %}Inventory Dashboard{% endblock %}
+
+{% block content %}
+<div class="inventory-container">
+    <h2 class="page-title">📦 Inventory Dashboard</h2>
+    <div class="stats">
+        <div class="card glass blue">
+            <h3>Total Items</h3>
+            <p>{{ total_items }}</p>
+        </div>
+        <div class="card glass green">
+            <h3>Total Stock</h3>
+            <p>{{ total_stock }}</p>
+        </div>
+        <div class="card glass pink">
+            <h3>Low Stock (≤ 5)</h3>
+            <p>{{ low_stock }}</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

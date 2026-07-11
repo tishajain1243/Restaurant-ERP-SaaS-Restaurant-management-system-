@@ -1,0 +1,29 @@
+{% extends 'dashboard/staff_base.html' %}
+{% block title %}Staff Dashboard{% endblock %}
+
+{% block content %}
+<div class="staff-dashboard">
+    <h2>👩‍💼 Staff Dashboard</h2>
+    <p>Welcome {{ user.username }} (Staff)</p>
+
+    <!-- ✅ POS App Card -->
+    <div class="pos-card">
+        <h3>💻 POS App</h3>
+        <p>Manage restaurant orders easily</p>
+        <a href="{% url 'order_create' %}" class="btn">➕ Create Order</a>
+        <a href="{% url 'order_list' %}" class="btn">📋 View Orders</a>
+    </div>
+
+    <!--  Recent Orders -->
+    <div class="summary">
+        <h3>Recent Orders</h3>
+        <ul>
+            {% for order in orders|slice:":5" %}
+                <li>#{{ order.id }} - {{ order.customer_name }} ({{ order.created_at|date:"d M Y, H:i" }})</li>
+            {% empty %}
+                <li>No orders yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+{% endblock %}

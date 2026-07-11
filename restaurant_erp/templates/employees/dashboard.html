@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees Dashboard</title>
+    <link rel="stylesheet" href="{% static 'employees_dashboard.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- ✅ Navbar -->
+    <nav class="navbar">
+        <div class="employees-nav">
+            <h2><i class="fas fa-users"></i> Employees</h2>
+            <ul>
+                <li><a href="{% url 'employees_dashboard' %}">Dashboard</a></li>
+                <li><a href="{% url 'employee_list' %}">Employee List</a></li>
+                <li><a href="{% url 'employee_create' %}">Add Employee</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ✅ Stats Cards (Clickable) -->
+    <div class="dashboard">
+        <div class="card blue">
+            <h3><a href="{% url 'employee_list' %}">Total Employees</a></h3>
+            <p>{{ total_employees }}</p>
+        </div>
+        <div class="card green">
+            <h3><a href="{% url 'employee_active_list' %}">Active Employees</a></h3>
+            <p>{{ active_employees }}</p>
+        </div>
+        <div class="card red">
+            <h3><a href="{% url 'employee_inactive_list' %}">Inactive Employees</a></h3>
+            <p>{{ inactive_employees }}</p>
+        </div>
+    </div>
+
+    <!-- ✅ Employee Cards -->
+    <div class="employee-grid">
+        {% for emp in employees %}
+            <div class="employee-card">
+                <h4>{{ emp.name }}</h4>
+                <p>Department: {{ emp.department }}</p>
+                <p>Status: {% if emp.is_active %} Active {% else %} Inactive {% endif %}</p>
+            </div>
+        {% empty %}
+            <p>No employees found.</p>
+        {% endfor %}
+    </div>
+</body>
+</html>

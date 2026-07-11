@@ -1,0 +1,120 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.pos-dashboard {
+    text-align: center;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.pos-dashboard h2 {
+    font-size: 34px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.pos-dashboard p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+/* =========================
+   ACTION CARDS
+========================= */
+.pos-actions {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.action-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 18px;
+    padding: 30px;
+    width: 260px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.35);
+}
+
+.action-card h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: white;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.action-card .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s;
+}
+
+.action-card .btn:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   CARD COLORS
+========================= */
+.new-order {
+    border-top: 5px solid #38bdf8;
+}
+
+.new-order .btn {
+    background: #38bdf8;
+}
+
+.new-order .btn:hover {
+    background: #0ea5e9;
+}
+
+.view-orders {
+    border-top: 5px solid #10b981;
+}
+
+.view-orders .btn {
+    background: #10b981;
+}
+
+.view-orders .btn:hover {
+    background: #059669;
+}
+
+/* Optional Third Card */
+.sales {
+    border-top: 5px solid #f59e0b;
+}
+
+.sales .btn {
+    background: #f59e0b;
+}
+
+.sales .btn:hover {
+    background: #d97706;
+}

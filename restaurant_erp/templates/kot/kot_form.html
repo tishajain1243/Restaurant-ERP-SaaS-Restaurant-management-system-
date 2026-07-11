@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KOT Form</title>
+    <link rel="stylesheet" href="{% static 'kot.css' %}">
+</head>
+<body>
+    <div class="kot-container">
+        <h2>KOT Form</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Save</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Report</title>
+    <link rel="stylesheet" href="{% static 'reports.css' %}">
+</head>
+<body>
+    <div class="reports-container">
+        <h2>Create Report</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Save</button>
+        </form>
+    </div>
+</body>
+</html>

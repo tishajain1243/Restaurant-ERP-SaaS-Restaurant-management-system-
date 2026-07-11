@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu Dashboard</title>
+    <link rel="stylesheet" href="{% static 'menu_dashboard.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- ✅ Navbar -->
+    <nav class="navbar">
+        <div class="menu-nav">
+            <h2><i class="fas fa-utensils"></i> Menu</h2>
+            <ul>
+                <li><a href="{% url 'menu_dashboard' %}">Dashboard</a></li>
+                <li><a href="{% url 'menu_create' %}">Add Item</a></li>
+                <li><a href="{% url 'menu_list' %}">Menu List</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ✅ Stats Cards (Clickable) -->
+    <div class="dashboard">
+        <div class="card blue">
+            <h3><a href="{% url 'menu_list' %}">Total Items</a></h3>
+            <p>{{ total_items }}</p>
+        </div>
+        <div class="card green">
+            <h3><a href="{% url 'menu_active_list' %}">Active Items</a></h3>
+            <p>{{ active_items }}</p>
+        </div>
+        <div class="card red">
+            <h3><a href="{% url 'menu_inactive_list' %}">Inactive Items</a></h3>
+            <p>{{ inactive_items }}</p>
+        </div>
+    </div>
+
+    <!-- ✅ Category-wise Menu Items -->
+    <div class="menu-grid">
+        {% for category, items in grouped_items.items %}
+            <h2 class="category-title">{{ category }}</h2>
+            <div class="category-grid">
+                {% for item in items %}
+                    <div class="menu-card">
+                        <h4>{{ item.name }}</h4>
+                        <p>Price: ₹{{ item.price }}</p>
+                        <p>Status: {% if item.is_available %} Active {% else %} Inactive {% endif %}</p>
+                    </div>
+                {% empty %}
+                    <p>No items in this category.</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

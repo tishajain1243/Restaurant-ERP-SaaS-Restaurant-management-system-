@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing Dashboard</title>
+    <link rel="stylesheet" href="{% static 'billing_dashboard.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Billing Dashboard</h2>
+        <ul>
+            <li><a href="{% url 'invoice_create' %}">🧾 Create Invoice</a></li>
+            <li><a href="{% url 'invoice_list' %}">📋 View Invoices</a></li>
+            <li><a href="{% url 'payment_create' %}">💳 New Payment</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard">
+        <div class="card">
+            <i class="fa fa-file-invoice"></i>
+            <h3>New Invoice</h3>
+            <a href="{% url 'invoice_create' %}" class="btn">Create</a>
+        </div>
+        <div class="card">
+            <i class="fa fa-list-alt"></i>
+            <h3>Invoice List</h3>
+            <a href="{% url 'invoice_list' %}" class="btn">View</a>
+        </div>
+        <div class="card">
+            <i class="fa fa-credit-card"></i>
+            <h3>New Payment</h3>
+            <a href="{% url 'payment_create' %}" class="btn">Add</a>
+        </div>
+    </div>
+</body>
+</html>

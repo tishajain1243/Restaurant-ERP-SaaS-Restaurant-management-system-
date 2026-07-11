@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cashier Dashboard</title>
+    <link rel="stylesheet" href="{% static 'cashier_dashboard.css' %}">
+</head>
+<body>
+<div class="dashboard-container">
+    <h2>💳 Cashier Dashboard</h2>
+    <p>Welcome {{ user.username }} (Cashier)</p>
+    <p>Your Role: {{ user.role }}</p>
+
+    <div class="modules">
+        <div class="module-card pos">
+            <h3>POS</h3>
+            <a href="{% url 'pos_dashboard' %}" class="btn">Open</a>
+        </div>
+        <div class="module-card billing">
+            <h3>Billing</h3>
+            <a href="{% url 'billing_dashboard' %}" class="btn">Open</a>
+        </div>
+        <div class="module-card inventory">
+            <h3>Inventory</h3>
+            <a href="{% url 'inventory_dashboard' %}" class="btn">Open</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

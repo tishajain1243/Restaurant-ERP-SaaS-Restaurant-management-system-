@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}{% endblock %}</title>
+    <!-- ✅ Staff Dashboard CSS link -->
+    <link rel="stylesheet" href="{% static 'staff_dashboard.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Staff Dashboard</h1>
+    </header>
+   
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

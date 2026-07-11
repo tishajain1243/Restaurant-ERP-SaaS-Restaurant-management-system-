@@ -1,0 +1,30 @@
+{% extends 'pos/pos_base.html' %}
+{% block title %}POS Dashboard{% endblock %}
+
+{% block content %}
+<div class="pos-dashboard">
+    <h2 class="page-title">🛒 POS Dashboard</h2>
+
+    <!-- Quick Stats -->
+    <div class="stats">
+        <div class="card gradient-blue">
+            <h3>Total Orders</h3>
+            <p>{{ total_orders }}</p>
+        </div>
+        <div class="card gradient-green">
+            <h3>Latest Order</h3>
+            {% if latest_order %}
+                <p>#{{ latest_order.id }} - {{ latest_order.customer_name }}</p>
+            {% else %}
+                <p>No orders yet</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+        <a href="{% url 'order_create' %}" class="btn primary">➕ Create New Order</a>
+        <a href="{% url 'order_list' %}" class="btn secondary">📋 View Orders</a>
+    </div>
+</div>
+{% endblock %}
